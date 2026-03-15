@@ -1,4 +1,4 @@
-# AMP AD Checker
+# AMP ADS Checker
 
 A simple tool to check for the presence of ads (`amp-ad` components) on AMP pages listed in a website's sitemap.
 
